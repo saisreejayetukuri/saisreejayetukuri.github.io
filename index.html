@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Yetukuri Sai Sreeja – Aspiring DevOps & Cloud Engineer. Portfolio showcasing cloud infrastructure, AWS, Nginx, and more." />
+  <title>Yetukuri Sai Sreeja | DevOps & Cloud Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Sreeja<span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#github">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-content" data-aos="fade-up">
+      <div class="hero-tag"><i class="fas fa-terminal"></i> DevOps &amp; Cloud Engineer</div>
+      <h1 class="hero-name">Yetukuri<br/><span class="gradient-text">Sai Sreeja</span></h1>
+      <p class="hero-subtitle">Aspiring DevOps &amp; Cloud Engineer</p>
+      <p class="hero-intro">I am an aspiring DevOps engineer passionate about building scalable cloud infrastructure and learning modern cloud technologies. I work with AWS, Nginx, and Git to deploy and manage applications in cloud environments.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Contact Me</a>
+        <a href="https://github.com/saisreejayetukuri" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github"></i> GitHub Profile</a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span>Scroll Down</span>
+        <i class="fas fa-chevron-down bounce"></i>
+      </div>
+    </div>
+    <div class="hero-floating-icons">
+      <div class="float-icon f1"><i class="devicon-amazonwebservices-original colored"></i></div>
+      <div class="float-icon f2"><i class="devicon-nginx-original colored"></i></div>
+      <div class="float-icon f3"><i class="fab fa-git-alt"></i></div>
+      <div class="float-icon f4"><i class="devicon-docker-plain colored"></i></div>
+      <div class="float-icon f5"><i class="fab fa-linux"></i></div>
+      <div class="float-icon f6"><i class="fas fa-cloud"></i></div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right">
+          <div class="about-card-glow">
+            <div class="about-avatar-ring">
+              <div class="about-avatar">
+                <i class="fas fa-user-astronaut"></i>
+              </div>
+              <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
+              <div class="orbit orbit-2"><span class="orbit-dot"></span></div>
+            </div>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">Tools</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="1">0</span>
+                <span class="stat-label">Year Exp.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <p class="about-paragraph">Yetukuri Sai Sreeja is a <strong>Computer Science student</strong> passionate about DevOps, cloud computing, and infrastructure management. She is currently learning and working with <strong>Amazon Web Services</strong>, focusing on EC2 instances and cloud hosting.</p>
+          <p class="about-paragraph">She has hands-on experience configuring <strong>Nginx servers</strong> and deploying applications on cloud infrastructure. She actively uses <strong>Git and GitHub</strong> for version control and project collaboration.</p>
+          <p class="about-paragraph">Her goal is to master the <strong>AWS ecosystem</strong> and become a skilled DevOps engineer capable of building scalable and reliable systems.</p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-cloud"></i> AWS</span>
+            <span class="tag"><i class="fas fa-server"></i> Nginx</span>
+            <span class="tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="tag"><i class="fas fa-code-branch"></i> DevOps</span>
+            <span class="tag"><i class="fas fa-graduation-cap"></i> CS Student</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SKILLS ====== -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Cloud -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-cat-header">
+            <i class="fas fa-cloud"></i>
+            <h3>Cloud</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-amazonwebservices-original colored"></i>
+                <span>AWS EC2</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="fas fa-network-wired"></i>
+                <span>Cloud Infrastructure</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="fas fa-infinity"></i>
+                <span>DevOps Fundamentals</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-cat-header">
+            <i class="fas fa-tools"></i>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-nginx-original colored"></i>
+                <span>Nginx</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-git-plain colored"></i>
+                <span>Git</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-cat-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-c-plain colored"></i>
+                <span>C</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-cplusplus-plain colored"></i>
+                <span>C++</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <i class="devicon-java-plain colored"></i>
+                <span>Java</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Skills -->
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-cat-header">
+            <i class="fas fa-brain"></i>
+            <h3>Other Skills</h3>
+          </div>
+          <div class="skill-icons-grid">
+            <div class="soft-skill">
+              <i class="fas fa-puzzle-piece"></i>
+              <span>Problem Solving</span>
+            </div>
+            <div class="soft-skill">
+              <i class="fas fa-clock"></i>
+              <span>Time Management</span>
+            </div>
+            <div class="soft-skill">
+              <i class="fas fa-lightbulb"></i>
+              <span>Creativity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card-glow"></div>
+          <div class="project-icon-wrap">
+            <i class="fas fa-hotel"></i>
+          </div>
+          <div class="project-content">
+            <h3>Hotel Management System</h3>
+            <p>Developed using programming concepts and database integration. Focused on managing hotel operations such as booking and billing.</p>
+            <div class="project-tags">
+              <span>C++</span>
+              <span>Database</span>
+              <span>OOP</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <div class="project-overlay-content">
+              <i class="fas fa-hotel fa-3x"></i>
+              <p>Hotel booking & billing management system with full CRUD operations.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card-glow"></div>
+          <div class="project-icon-wrap">
+            <i class="devicon-amazonwebservices-original colored"></i>
+          </div>
+          <div class="project-content">
+            <h3>AWS Cloud Practice</h3>
+            <p>Hands-on experience with launching EC2 instances, hosting web servers using Nginx, and learning cloud infrastructure setup on AWS.</p>
+            <div class="project-tags">
+              <span>AWS EC2</span>
+              <span>Nginx</span>
+              <span>Cloud</span>
+            </div>
+          </div>
+          <div class="project-overlay">
+            <div class="project-overlay-content">
+              <i class="devicon-amazonwebservices-original fa-3x"></i>
+              <p>Deployed and configured cloud instances with Nginx web server hosting.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LEARNING JOURNEY ====== -->
+  <section class="section journey-section" id="journey">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Growth Path</span>
+        <h2 class="section-title">Learning <span class="gradient-text">Journey</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="journey-grid">
+        <div class="journey-card current" data-aos="fade-right">
+          <div class="journey-card-header">
+            <div class="journey-status-badge learning">Currently Learning</div>
+            <i class="fas fa-spinner fa-spin"></i>
+          </div>
+          <ul class="journey-list">
+            <li><i class="devicon-amazonwebservices-original colored"></i> AWS EC2</li>
+            <li><i class="fas fa-cloud"></i> Cloud Infrastructure</li>
+            <li><i class="devicon-nginx-original colored"></i> Nginx Web Hosting</li>
+            <li><i class="devicon-git-plain colored"></i> Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div class="journey-divider"><i class="fas fa-arrow-right"></i></div>
+        <div class="journey-card upcoming" data-aos="fade-left">
+          <div class="journey-card-header">
+            <div class="journey-status-badge upcoming-badge">Coming Up Next</div>
+            <i class="fas fa-rocket"></i>
+          </div>
+          <ul class="journey-list">
+            <li><i class="fas fa-shield-alt"></i> AWS IAM</li>
+            <li><i class="fas fa-network-wired"></i> AWS VPC</li>
+            <li><i class="devicon-docker-plain colored"></i> Docker</li>
+            <li><i class="fas fa-infinity"></i> CI/CD Pipelines</li>
+            <li><i class="devicon-kubernetes-plain colored"></i> Kubernetes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GITHUB ====== -->
+  <section class="section github-section" id="github">
+    <div class="container">
+      <div class="github-cta" data-aos="zoom-in">
+        <div class="github-icon-wrap">
+          <i class="fab fa-github"></i>
+        </div>
+        <h2>Check Out My <span class="gradient-text">GitHub</span></h2>
+        <p>Explore my repositories, contributions, and open-source projects on GitHub. See my code in action!</p>
+        <a href="https://github.com/saisreejayetukuri" target="_blank" rel="noopener" class="btn btn-primary btn-lg" id="github-btn">
+          <i class="fab fa-github"></i> View My Projects
+        </a>
+        <div class="github-stats-row">
+          <div class="gh-stat"><i class="fas fa-code-branch"></i><span>Repositories</span></div>
+          <div class="gh-stat"><i class="fas fa-star"></i><span>Stars</span></div>
+          <div class="gh-stat"><i class="fas fa-users"></i><span>Followers</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's Connect</h3>
+          <p>I'm always open to discussing DevOps opportunities, cloud projects, or collaboration. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:saisreeja@email.com" class="contact-link" id="contact-email">
+              <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-val">saisreeja@email.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link" id="contact-linkedin">
+              <div class="contact-link-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-val">Yetukuri Sai Sreeja</span>
+              </div>
+            </a>
+            <a href="https://github.com/saisreejayetukuri" target="_blank" rel="noopener" class="contact-link" id="contact-github">
+              <div class="contact-link-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-val">saisreejayetukuri</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-comment-dots"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Sreeja<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">© 2026 Yetukuri Sai Sreeja | DevOps &amp; Cloud Portfolio</p>
+      <div class="footer-socials">
+        <a href="https://github.com/saisreejayetukuri" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:saisreeja@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
